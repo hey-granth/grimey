@@ -1,0 +1,29 @@
+# build output
+bin/
+build/
+dist/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# tests
+*.test
+
+# SQLite DB
+*.db
+
+# app config
+config.yaml
+
+# OS trash
+.DS_Store
+Thumbs.db
+
+.idea
+.vscode
+*.log
+node_modules/
+.env
+.env.local
+.env.*.local
